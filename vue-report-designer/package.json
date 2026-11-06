@@ -9,9 +9,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@devexpress/analytics-core": "26.1-stable",
-    "devexpress-reporting": "26.1-stable",
-    "devextreme": "26.1-stable",
+    "@devexpress/analytics-core": "26.2-stable",
+    "devexpress-reporting": "26.2-stable",
+    "devextreme": "26.2-stable",
     "vue": "^3.5.13"
   },
   "devDependencies": {
